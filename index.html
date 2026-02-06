@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>sphere_explosion（nebula）をCDNで実現</title>
+    <link rel="stylesheet" href="../../src/style.css" />
+    <script src="../../src/config.js" type="module"></script>
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://cdn.jsdelivr.net/npm/three@0.122.0/build/three.module.js",
+          "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.122.0/examples/jsm/"
+        }
+      }
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/three-nebula@4.0.0/build/three-nebula.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  </head>
+  <body>
+    <!-- <div id="webgl"></div> -->
+    <!-- <div id="back-filter" class="original-css-backdropFilter"></div> -->
+    <!-- <p id="text">sphere explosion</p> -->
+    <!-- <span id="info"></span> -->
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
